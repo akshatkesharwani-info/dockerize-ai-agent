@@ -1,0 +1,52 @@
+INFO:     Started server process [1694]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60374 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60390 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60402 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44130 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44136 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44148 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44164 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44166 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44178 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44186 - "POST /ask HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:44198 - "POST /ask HTTP/1.1" 413 Content Too Large
+INFO:     127.0.0.1:44200 - "POST /ask HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:44214 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44216 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44226 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44238 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44248 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44264 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44272 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:44278 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55530 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55534 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55550 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55554 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55570 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55582 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55590 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55604 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55612 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55614 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55642 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55658 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55672 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55680 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55692 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55694 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59510 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59512 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59516 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59526 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53090 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53102 - "POST /ask HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53118 - "POST /ask HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1694]
